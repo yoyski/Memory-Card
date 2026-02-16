@@ -1,0 +1,92 @@
+body {
+font-size: 16px;
+display: flex;
+justify-content: center;
+margin: 0;
+margin-top: 10px;
+padding: 0;
+color: #333333;
+font-family: Arial, sans-serif;
+}
+
+.memory-card-container {
+display: flex;
+flex-direction: column;
+align-items: center;
+row-gap: 10px;
+width: 80%;
+max-width: 400px;
+border-radius: 10px;
+box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+background-color: #FFFFFF;
+padding: 20px;
+border: 1px solid #DDDDDD;
+}
+
+h1 {
+  margin: 0;
+}
+
+.js-plus-card{
+  text-align: center;
+  margin-top: 10px;
+  background-color: white;
+  border: solid black;
+  border-radius: 2px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  display: none;
+}
+
+.new-plus-card{
+  display: block;
+}
+
+.question-and-answer{
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+  width: 95%;
+  padding-top: 20px;
+}
+
+.new-question-and-answer{
+  display: none;
+}
+
+.question-and-answer > input{
+  height: 30px;
+  padding-left: 10px;
+  margin-bottom: 17px;
+  outline: none;
+}
+.question-and-answer > p{
+  margin: 0;
+}
+
+.question-and-answer > .js-add-cards{
+  align-self: center;
+  background-color: white;
+  border: solid black;
+  border-radius: 2px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.play-cards{
+  display: none;
+}
+.new-play-cards{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 10px;
+  width: 100%;
+}
+
+.play-cards > .question-card {
+  width: 95%;
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: solid black 1px;
+}
